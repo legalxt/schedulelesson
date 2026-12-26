@@ -18,6 +18,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { fileURLToPath } from 'node:url';
 import { NEW } from './new.i18n.mjs';
+import { createHash } from 'node:crypto';
 
 const SITE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = (process.env.SITE_ORIGIN || '').replace(/\/+$/, '');
@@ -194,8 +195,11 @@ function render(L, P) {
   ].join('\n');
   out = out.replace(/(<!--seo:start[^>]*-->)[\s\S]*?(<!--seo:end-->)/, `$1\n${seo}\n$2`);
   if (!out.includes(seo)) throw new Error('seo markers not found');
-  return out;
+  // css/js addresses carry a content hash: a new page never pairs with an old cached stylesheet
+  return out.replace(/((?:href|src)=")((?:css|js)\/[^"?]+\.(?:css|js))(?:\?v=[^"]*)?"/g, (_, a, f) => `${a}${f}?v=${hash(f)}"`);
 }
+
+function hash(f) { return createHash('sha1').update(fs.readFileSync(path.join(SITE, f))).digest('hex').slice(0, 8); }
 
 for (const P of [HOME, NEWS]) for (const L of LANGS) {
   const file = path.join(SITE, P.out(L));

@@ -453,7 +453,7 @@
 
   function buildHero(mob, vw, vh) {
     const cam = $('.hero-cam'), island = $('.hero .island');
-    const navH = mob ? 52 : 56;
+    const navH = (mob ? 52 : 56) + (parseFloat(getComputedStyle(html).getPropertyValue('--rbH')) || 0); // + лента «Что нового»
     let W, Yf;
     if (!mob) {
       W = Math.round(Math.min(330, (vh * 0.7) / 2.1741));

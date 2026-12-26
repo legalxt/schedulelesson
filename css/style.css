@@ -22,6 +22,7 @@
   --text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --gut:clamp(20px,6vw,96px);
   --navH:56px;
+  --rbH:38px;
   --maxw:1440px;
   /* one left/right edge for everything: nav, cinema copy, sections, footer */
   --cx:max(var(--gut),calc((100vw - var(--maxw))/2));
@@ -68,6 +69,20 @@ ul,ol{list-style:none}
 .nav-in{height:var(--navH);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 var(--cx);transition:height .35s cubic-bezier(.2,.7,.2,1)}
 .nav.scrolled,.nav.open{background:rgba(0,0,0,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom-color:rgba(255,255,255,.07)}
 .nav.scrolled .nav-in{height:48px}
+/* лента «Что нового» над шапкой: видна только в самом верху страницы */
+.ribbon{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;height:var(--rbH);padding:0 var(--gut);overflow:hidden;font-size:13px;font-weight:550;letter-spacing:-.005em;color:#fff;white-space:nowrap;background:linear-gradient(90deg,#8E1730,#C3262F 45%,#0F5A38);transition:margin-top .35s cubic-bezier(.2,.7,.2,1),visibility 0s}
+.ribbon::after{content:"";position:absolute;top:0;bottom:0;left:0;width:180px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.13),transparent);transform:translateX(-200px);animation:rbShine 7s ease-in-out infinite}
+.nav.scrolled .ribbon,.nav.open .ribbon{margin-top:calc(var(--rbH)*-1);visibility:hidden;transition:margin-top .35s cubic-bezier(.2,.7,.2,1),visibility 0s .35s}
+.rb-ball{flex:none;align-self:flex-start;transform-origin:50% 0;animation:rbSwing 2.8s ease-in-out infinite alternate}
+.rb-s{display:none}
+.rb-b{display:inline-flex;align-items:center;gap:5px;height:25px;padding:0 9px 0 12px;border-radius:99px;font-weight:600;background:rgba(255,255,255,.2);transition:background-color .2s}
+.rb-b svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.ribbon:hover .rb-b{background:rgba(255,255,255,.32)}
+.ribbon:hover .rb-b svg{transform:translateX(3px)}
+.ribbon:focus-visible{outline-offset:-3px}
+@keyframes rbSwing{from{transform:rotate(-17deg)}to{transform:rotate(17deg)}}
+@keyframes rbShine{0%,55%{transform:translateX(-200px)}100%{transform:translateX(100vw)}}
+@media (max-width:600px){.ribbon{gap:9px}.rb-t{display:none}.rb-s{display:inline}}
 .brand{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:-.01em;white-space:nowrap;min-height:44px}
 .brand img{width:28px;height:28px;border-radius:7px;transition:width .35s,height .35s}
 .nav.scrolled .brand img{width:24px;height:24px;border-radius:6px}
@@ -208,7 +223,7 @@ html:not(.js) #heroShot{display:none}
 .isl-cmp b{color:var(--cyan);font-size:.95em;font-weight:600;font-variant-numeric:tabular-nums}
 
 /* ============================ HERO (static) ============================ */
-.hero{position:relative;background:#000;padding:calc(var(--navH) + 64px) var(--gut) 90px;overflow:hidden}
+.hero{position:relative;background:#000;padding:calc(var(--navH) + var(--rbH) + 64px) var(--gut) 90px;overflow:hidden}
 .hero .pin{position:relative;max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:64px;align-items:center}
 .hero .aurora{inset:0 -30%}
 .copyA{display:none}
@@ -593,7 +608,7 @@ html.cine .tap-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hid
 }
 /* stacked hero / layers layout (narrow or portrait screens) — keep in sync with STACK_MQ in main.js */
 @media (max-width:899px),(max-aspect-ratio:21/20){
-  .hero{padding:calc(var(--navH) + 40px) var(--gut) 70px}
+  .hero{padding:calc(var(--navH) + var(--rbH) + 40px) var(--gut) 70px}
   .hero .pin{grid-template-columns:1fr;gap:48px;justify-items:center;text-align:center}
   .cam{--W:min(60vw,280px)}
   .b-side{margin-left:auto;margin-right:auto}

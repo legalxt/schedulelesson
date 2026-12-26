@@ -96,4 +96,100 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/it.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/"/>
   </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-ru.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-pl.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-fr.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-es.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
+  <url>
+    <loc>https://schedulelesson.app/whats-new-it.html</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://schedulelesson.app/whats-new.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://schedulelesson.app/whats-new-ru.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://schedulelesson.app/whats-new-en.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://schedulelesson.app/whats-new-pl.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://schedulelesson.app/whats-new-de.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://schedulelesson.app/whats-new-fr.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://schedulelesson.app/whats-new-es.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://schedulelesson.app/whats-new-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://schedulelesson.app/whats-new.html"/>
+  </url>
 </urlset>
